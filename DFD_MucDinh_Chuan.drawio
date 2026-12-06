@@ -1,0 +1,218 @@
+<mxfile host="app.diagrams.net" modified="2026-11-03T18:58:00.000Z" agent="Mozilla/5.0" version="21.0.0" type="device">
+  <diagram id="dfd_muc_dinh" name="DFD Muc Dinh">
+    <mxGraphModel dx="1422" dy="860" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- TÁC NHÂN NGOÀI (EXTERNAL ENTITIES - RECTANGLE ĐẬM) -->
+        <mxCell id="khach_hang" value="&lt;b&gt;KHÁCH HÀNG&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#F1F5F9;strokeColor=#475569;fontFamily=Segoe UI;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="260" y="40" width="130" height="45" as="geometry" />
+        </mxCell>
+
+        <mxCell id="le_tan" value="&lt;b&gt;NHÂN VIÊN LỄ TÂN&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#F1F5F9;strokeColor=#475569;fontFamily=Segoe UI;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="680" y="40" width="140" height="45" as="geometry" />
+        </mxCell>
+
+        <mxCell id="buong_phong" value="&lt;b&gt;BỘ PHẬN BUỒNG PHÒNG&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#F1F5F9;strokeColor=#475569;fontFamily=Segoe UI;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="960" y="150" width="150" height="45" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ke_toan" value="&lt;b&gt;KẾ TOÁN&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#F1F5F9;strokeColor=#475569;fontFamily=Segoe UI;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="880" y="415" width="130" height="45" as="geometry" />
+        </mxCell>
+
+        <mxCell id="quan_ly" value="&lt;b&gt;BAN QUẢN LÝ&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#F1F5F9;strokeColor=#475569;fontFamily=Segoe UI;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="880" y="700" width="130" height="45" as="geometry" />
+        </mxCell>
+
+        <!-- TIẾN TRÌNH (PROCESSES - ELLIPSE XANH TRANG NHÃ) -->
+        <mxCell id="p7" value="&lt;b&gt;7.0&lt;/b&gt;&lt;br&gt;Quản lý&lt;br&gt;Khách hàng" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#EFF6FF;strokeColor=#2563EB;fontFamily=Segoe UI;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="150" y="140" width="110" height="65" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p1" value="&lt;b&gt;1.0&lt;/b&gt;&lt;br&gt;Quản lý Đặt phòng&lt;br&gt;&amp;amp; Lưu trú" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#EFF6FF;strokeColor=#2563EB;fontFamily=Segoe UI;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="470" y="140" width="130" height="65" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p2" value="&lt;b&gt;2.0&lt;/b&gt;&lt;br&gt;Quản lý Sơ đồ&lt;br&gt;&amp;amp; Trạng thái" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#EFF6FF;strokeColor=#2563EB;fontFamily=Segoe UI;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="780" y="140" width="120" height="65" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p3" value="&lt;b&gt;3.0&lt;/b&gt;&lt;br&gt;Quản lý Dịch vụ&lt;br&gt;buồng phòng" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#EFF6FF;strokeColor=#2563EB;fontFamily=Segoe UI;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="260" y="405" width="120" height="65" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p4" value="&lt;b&gt;4.0&lt;/b&gt;&lt;br&gt;Quản lý Thanh toán&lt;br&gt;&amp;amp; Công nợ" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#EFF6FF;strokeColor=#2563EB;fontFamily=Segoe UI;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="540" y="400" width="140" height="75" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p6" value="&lt;b&gt;6.0&lt;/b&gt;&lt;br&gt;Báo cáo&lt;br&gt;&amp;amp; Thống kê" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#EFF6FF;strokeColor=#2563EB;fontFamily=Segoe UI;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="545" y="690" width="130" height="65" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p5" value="&lt;b&gt;5.0&lt;/b&gt;&lt;br&gt;Quản trị Hệ thống&lt;br&gt;&amp;amp; Danh mục" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#EFF6FF;strokeColor=#2563EB;fontFamily=Segoe UI;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="545" y="850" width="130" height="65" as="geometry" />
+        </mxCell>
+
+        <!-- KHO DỮ LIỆU (DATA STORES - KÝ HIỆU CHUẨN 2 ĐƯỜNG SONG SONG) -->
+        <mxCell id="d1" value="D1: KHACHHANG" style="shape=partialRectangle;top=1;bottom=1;fillColor=#FEF9C3;strokeColor=#CA8A04;fontFamily=Segoe UI;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="140" y="270" width="130" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="d3" value="D3: DATPHONG" style="shape=partialRectangle;top=1;bottom=1;fillColor=#FEF9C3;strokeColor=#CA8A04;fontFamily=Segoe UI;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="410" y="270" width="120" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="d4" value="D4: PHIEULUUTRU" style="shape=partialRectangle;top=1;bottom=1;fillColor=#FEF9C3;strokeColor=#CA8A04;fontFamily=Segoe UI;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="570" y="270" width="130" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="d2" value="D2: PHONG &amp;amp; LOAI" style="shape=partialRectangle;top=1;bottom=1;fillColor=#FEF9C3;strokeColor=#CA8A04;fontFamily=Segoe UI;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="775" y="270" width="130" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="d5" value="D5: DICHVU" style="shape=partialRectangle;top=1;bottom=1;fillColor=#FEF9C3;strokeColor=#CA8A04;fontFamily=Segoe UI;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="417" width="110" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="d6" value="D6: HOADON" style="shape=partialRectangle;top=1;bottom=1;fillColor=#FEF9C3;strokeColor=#CA8A04;fontFamily=Segoe UI;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="460" y="550" width="110" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="d7" value="D7: THANHTOAN" style="shape=partialRectangle;top=1;bottom=1;fillColor=#FEF9C3;strokeColor=#CA8A04;fontFamily=Segoe UI;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="650" y="550" width="120" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="d8" value="D8: NHATKYHOATDONG" style="shape=partialRectangle;top=1;bottom=1;fillColor=#FEF9C3;strokeColor=#CA8A04;fontFamily=Segoe UI;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="860" y="862" width="160" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- ĐƯỜNG KẾT NỐI (DATA FLOWS - MŨI TÊN GỌN GÀNG) -->
+        <!-- Khách hàng <-> 7.0 & 1.0 -->
+        <mxCell id="e1" value="Hồ sơ khách" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#334155;fontSize=10;fontFamily=Segoe UI;" edge="1" parent="1" source="khach_hang" target="p7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="Lưu &amp;amp; Tra cứu" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#334155;fontSize=10;fontFamily=Segoe UI;startArrow=classic;startFill=1;" edge="1" parent="1" source="p7" target="d1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="Yêu cầu đặt phòng" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#334155;fontSize=10;fontFamily=Segoe UI;" edge="1" parent="1" source="khach_hang" target="p1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="Xác nhận đặt" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#334155;fontSize=10;fontFamily=Segoe UI;dashed=0;" edge="1" parent="1" source="p1" target="khach_hang">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="490" y="110" />
+              <mxPoint x="350" y="110" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Lễ tân <-> 1.0, 2.0, 3.0, 4.0 -->
+        <mxCell id="e5" value="Check-in/out" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#334155;fontSize=10;fontFamily=Segoe UI;" edge="1" parent="1" source="le_tan" target="p1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="Sơ đồ phòng" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#334155;fontSize=10;fontFamily=Segoe UI;" edge="1" parent="1" source="p2" target="le_tan">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" value="Yêu cầu dịch vụ" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#334155;fontSize=10;fontFamily=Segoe UI;" edge="1" parent="1" source="le_tan" target="p3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="750" y="370" />
+              <mxPoint x="340" y="370" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" value="Yêu cầu tính tiền" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#334155;fontSize=10;fontFamily=Segoe UI;" edge="1" parent="1" source="le_tan" target="p4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="710" y="380" />
+              <mxPoint x="640" y="380" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Buồng phòng <-> 2.0 <-> D2 -->
+        <mxCell id="e9" value="Trạng thái dọn" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#334155;fontSize=10;fontFamily=Segoe UI;startArrow=classic;startFill=1;" edge="1" parent="1" source="buong_phong" target="p2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" value="Cập nhật phòng" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#334155;fontSize=10;fontFamily=Segoe UI;startArrow=classic;startFill=1;" edge="1" parent="1" source="p2" target="d2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- 1.0 -> D3, D4 -->
+        <mxCell id="e11" value="Lưu đặt cọc" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#334155;fontSize=10;fontFamily=Segoe UI;" edge="1" parent="1" source="p1" target="d3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" value="Ghi lưu trú" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#334155;fontSize=10;fontFamily=Segoe UI;" edge="1" parent="1" source="p1" target="d4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- 3.0 <-> D5 -->
+        <mxCell id="e13" value="Đơn giá &amp;amp; Lượt dùng" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#334155;fontSize=10;fontFamily=Segoe UI;startArrow=classic;startFill=1;" edge="1" parent="1" source="p3" target="d5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- D3, D4, D5 -> 4.0 -->
+        <mxCell id="e14" value="Trừ cọc" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#334155;fontSize=10;fontFamily=Segoe UI;" edge="1" parent="1" source="d3" target="p4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" value="Tiền phòng" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#334155;fontSize=10;fontFamily=Segoe UI;" edge="1" parent="1" source="d4" target="p4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" value="Tiền dịch vụ" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#334155;fontSize=10;fontFamily=Segoe UI;" edge="1" parent="1" source="p3" target="p4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- 4.0 -> D6, D7, Khách hàng, Kế toán -->
+        <mxCell id="e17" value="Lưu HĐ" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#334155;fontSize=10;fontFamily=Segoe UI;" edge="1" parent="1" source="p4" target="d6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" value="Lưu thanh toán" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#334155;fontSize=10;fontFamily=Segoe UI;" edge="1" parent="1" source="p4" target="d7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" value="Hóa đơn &amp;amp; Biên lai" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#334155;fontSize=10;fontFamily=Segoe UI;" edge="1" parent="1" source="p4" target="khach_hang">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="550" y="340" />
+              <mxPoint x="290" y="340" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e20" value="Thu nợ B2B &amp;amp; Biên lai" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#334155;fontSize=10;fontFamily=Segoe UI;startArrow=classic;startFill=1;" edge="1" parent="1" source="ke_toan" target="p4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- D6, D7 -> 6.0 -->
+        <mxCell id="e21" value="TT Hóa đơn" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#334155;fontSize=10;fontFamily=Segoe UI;" edge="1" parent="1" source="d6" target="p6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e22" value="TT Thanh toán" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#334155;fontSize=10;fontFamily=Segoe UI;" edge="1" parent="1" source="d7" target="p6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- 6.0 -> Kế toán, Quản lý -->
+        <mxCell id="e23" value="Báo cáo công nợ" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#334155;fontSize=10;fontFamily=Segoe UI;" edge="1" parent="1" source="p6" target="ke_toan">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="750" y="710" />
+              <mxPoint x="750" y="440" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e24" value="Báo cáo doanh thu" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#334155;fontSize=10;fontFamily=Segoe UI;" edge="1" parent="1" source="p6" target="quan_ly">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Quản lý <-> 5.0 <-> D8 -->
+        <mxCell id="e25" value="Cấu hình hệ thống" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#334155;fontSize=10;fontFamily=Segoe UI;" edge="1" parent="1" source="quan_ly" target="p5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e26" value="Ghi &amp;amp; Đọc Log" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#334155;fontSize=10;fontFamily=Segoe UI;startArrow=classic;startFill=1;" edge="1" parent="1" source="p5" target="d8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
